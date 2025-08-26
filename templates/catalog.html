@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .product-thumb{
+      height:clamp(150px,22vw,210px);
+      width:100%;
+      object-fit:cover;object-position:center;
+      border-top-left-radius:.5rem;border-top-right-radius:.5rem;
+    }
+    .card-title{font-size:1.05rem}
+    .card-text{font-size:.95rem;color:#5f6b7a}
+  </style>
+</head>
+<body class="bg-light">
+<div class="d-flex">
+
+  <aside class="d-flex flex-column bg-dark text-white p-3" style="width:240px; min-height:100vh;">
+    <div class="d-flex align-items-center mb-4">
+      <span class="fs-4 fw-bold">B</span><span class="ms-2">Меню</span>
+    </div>
+    <nav class="nav flex-column gap-2">
+      <a class="btn btn-outline-light text-start" href="/">Главная</a>
+      <a class="btn btn-outline-light text-start" href="/catalog">Категории</a>
+      <a class="btn btn-outline-light text-start" href="/category">Заказы</a>
+      <a class="btn btn-outline-light text-start" href="/contacts">Контакты</a>
+    </nav>
+    <div class="dropdown mt-auto pt-3 border-top">
+      <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle"
+         id="dropdownUser1" data-bs-toggle="dropdown" aria-expanded="false">
+        <img
+          src="https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=64&q=60"
+          alt="Аватар — авокадо" width="32" height="32"
+          class="rounded-circle me-2" style="object-fit: cover;"
+          onerror="this.onerror=null;this.src='https://picsum.photos/seed/avocado/64/64';">
+        <strong>Пользователь</strong>
+      </a>
+      <ul class="dropdown-menu dropdown-menu-dark text-small shadow" aria-labelledby="dropdownUser1">
+        <li><a class="dropdown-item" href="#">Профиль</a></li>
+        <li><a class="dropdown-item" href="#">Выход</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="container my-5">
+    <h1 class="display-6 text-center mb-4">Каталог</h1>
+
+    <div class="row g-4">
+      <!-- Наушники -->
+      <div class="col-12 col-md-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1518446952450-592fbd2d5d43?auto=format&fit=crop&w=1200&q=80"
+               alt="Беспроводные наушники на столе" class="product-thumb"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/headphones/800/400';">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title mb-2">Беспроводные наушники AirBeat</h5>
+            <p class="card-text mb-3">До 20 часов без подзарядки. Чистый звук, Bluetooth 5.3, активное шумоподавление.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <a href="#" class="btn btn-sm btn-outline-secondary">Подробнее</a>
+                <a href="#" class="btn btn-sm btn-primary">В корзину</a>
+              </div>
+              <small class="text-body-secondary">в наличии</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Лампа -->
+      <div class="col-12 col-md-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1200&q=80"
+               alt="Умная RGB-лампа на прикроватном столике" class="product-thumb"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/lamp/800/400';">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title mb-2">Умная лампа Glow Lite</h5>
+            <p class="card-text mb-3">16 млн цветов, регулировка яркости, управление со смартфона и голосом. Режим «ночник».</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <a href="#" class="btn btn-sm btn-outline-secondary">Подробнее</a>
+                <a href="#" class="btn btn-sm btn-primary">В корзину</a>
+              </div>
+              <small class="text-body-secondary">хит продаж</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Браслет -->
+      <div class="col-12 col-md-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1526401485004-2fda9f4ca2f7?auto=format&fit=crop&w=1200&q=80"
+               alt="Фитнес-браслет на руке" class="product-thumb"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/band/800/400';">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title mb-2">Фитнес-браслет Pulse X</h5>
+            <p class="card-text mb-3">Мониторинг пульса и сна, шагомер, уведомления со смартфона. Водозащита IP68.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <a href="#" class="btn btn-sm btn-outline-secondary">Подробнее</a>
+                <a href="#" class="btn btn-sm btn-primary">В корзину</a>
+              </div>
+              <small class="text-body-secondary">новинка</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Рюкзак -->
+      <div class="col-12 col-md-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1514477917009-389c76a86b68?auto=format&fit=crop&w=1200&q=80"
+               alt="Городской рюкзак на лавке" class="product-thumb"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/backpack/800/400';">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title mb-2">Рюкзак UrbanPack 20L</h5>
+            <p class="card-text mb-3">Водоотталкивающая ткань, отделение для ноутбука 15&quot;, скрытый карман и эргономичные лямки.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <div class="btn-group">
+                <a href="#" class="btn btn-sm btn-outline-secondary">Подробнее</a>
+                <a href="#" class="btn btn-sm btn-primary">В корзину</a>
+              </div>
+              <small class="text-body-secondary">последние 7 шт.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

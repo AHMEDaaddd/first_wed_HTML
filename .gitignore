@@ -1,0 +1,26 @@
+# IDE
+.idea/
+.vscode/
+
+# venv
+venv/
+.env
+env/
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# SQLite/DB
+*.sqlite
+*.sqlite3
+db.sqlite3
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
